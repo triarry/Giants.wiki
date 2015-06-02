@@ -7,6 +7,8 @@ A Minecraft/Bukkit plugin made by triarry, main source code by Mammothskier
 
 Main Permissions:
 
+<pre><code>
+
 permissions:
     bunnies.*:
         description: Gives all permissions.
