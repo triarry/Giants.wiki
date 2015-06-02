@@ -27,9 +27,7 @@ Main Permissions:
         default: false
     bunnies.version:
         description: Displays the version of the plugin running on the server.
-        default: false
-
-</code></pre>
+        default: false</code></pre>
 
 ## Commands
 
